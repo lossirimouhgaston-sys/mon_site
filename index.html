@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GastonTech Solutions - Formation Bureautique</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f4f7f6; display: flex; justify-content: center; align-items: center; min-height: 100vh; margin: 0; }
+        .card { background: white; padding: 2rem; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); width: 90%; max-width: 400px; text-align: center; }
+        h1 { color: #2c3e50; margin-bottom: 0.5rem; font-size: 24px; }
+        p { color: #7f8c8d; margin-bottom: 1.5rem; font-size: 15px; }
+        input { width: 100%; padding: 12px; margin: 8px 0; border: 1px solid #ddd; border-radius: 6px; box-sizing: border-box; }
+        button { width: 100%; padding: 12px; background-color: #25d366; color: white; border: none; border-radius: 6px; font-size: 16px; cursor: pointer; font-weight: bold; margin-top: 10px; }
+        button:hover { background-color: #128c7e; }
+        .logo-img { width: 180px; max-width: 100%; height: auto; margin-bottom: 15px; }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <!-- Votre logo transparent s'affichera ici -->
+    <img src="logo.png" alt="Logo GastonTech Solutions" class="logo-img">
+    
+    <h1>GastonTech Solutions</h1>
+    <p>Formez-vous à la bureautique avec un Ingénieur certifié.</p>
+    
+    <form id="inscriptionForm">
+        <input type="text" id="nom" placeholder="Votre Nom et Prénom" required>
+        <input type="text" id="ville" placeholder="Votre Ville" required>
+        <button type="submit">S'inscrire sur WhatsApp</button>
+    </form>
+</div>
+
+<script>
+    document.getElementById('inscriptionForm').addEventListener('submit', function(e) {
+        e.preventDefault();
+        let nom = document.getElementById('nom').value;
+        let ville = document.getElementById('ville').value;
+        
+        let numero = "23568032249"; 
+        let message = "Bonjour GastonTech Solutions, je m'appelle " + nom + ", je réside à " + ville + " et je souhaite m'inscrire à la formation bureautique.";
+        window.open("https://wa.me/" + numero + "?text=" + encodeURIComponent(message), "_blank");
+    });
+</script>
+
+</body>
+</html>
